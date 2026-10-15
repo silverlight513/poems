@@ -53,6 +53,7 @@
 51. [Untethered rage](/poems/Untethered%20rage.txt)
 52. [No words](/poems/No%20words.txt)
 53. [Swallow that hungry pride](/poems/Swallow%20that%20hungry%20pride.txt)
+54. [I want to be poetic](/poems/I%20want%20to%20be%20poetic.txt)
 
 # Snippets
 
