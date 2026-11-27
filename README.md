@@ -91,6 +91,7 @@
 2. [Creu caru](dyfyniad/Creu%20caru.dyfyniad.txt)
 3. [Dwi'n caru fy bywyd](/dyfniad/Dwi'n%20caru%20fy%20bywyd.txt)
 4. [Lladd fi](/dyfyniad/Lladd%20fi.txt)
+5. [Y Mynyddoedd](/dyfyniad/Y%20Mynyddoedd.txt)
 
 ## Inspirational Poets
 
